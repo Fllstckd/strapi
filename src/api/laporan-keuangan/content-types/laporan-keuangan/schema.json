@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "laporan_keuangans",
+  "info": {
+    "singularName": "laporan-keuangan",
+    "pluralName": "laporan-keuangans",
+    "displayName": "Laporan Keuangan"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "laporan": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

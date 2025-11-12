@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_navlinks",
+  "info": {
+    "displayName": "Navlink",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "sub_links": {
+      "type": "component",
+      "component": "shared.sub-link",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

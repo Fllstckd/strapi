@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "promo_pages",
+  "info": {
+    "singularName": "promo-page",
+    "pluralName": "promo-pages",
+    "displayName": "Promo Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "header_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
